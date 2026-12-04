@@ -59,4 +59,4 @@ Provided "as is", without warranty. "Grok", "Grok Bot" and "X" are trademarks of
 
 ## License
 
-[MIT](LICENSE) © 2026 Tsz Kit Zhao
+[MIT](LICENSE) © 2026 Ni_ck
