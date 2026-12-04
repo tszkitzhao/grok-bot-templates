@@ -59,4 +59,4 @@
 
 ## 许可证
 
-[MIT](LICENSE) © 2026 赵梓杰 Tsz Kit Zhao
+[MIT](LICENSE) © 2026 Ni_ck
