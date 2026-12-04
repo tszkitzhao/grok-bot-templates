@@ -7,7 +7,7 @@ _Last updated: December 4, 2026_
 ## English
 
 ### 1. Not affiliated with xAI or X
-This is an independent, community project by Tsz Kit Zhao. It is **not** created, endorsed, sponsored or reviewed by xAI, SpaceXAI, X Corp. or any of their affiliates. "Grok", "Grok Bot", "X" and related names and logos are trademarks of their respective owners and are used here only to describe compatibility.
+This is an independent, community project by Ni_ck. It is **not** created, endorsed, sponsored or reviewed by xAI, SpaceXAI, X Corp. or any of their affiliates. "Grok", "Grok Bot", "X" and related names and logos are trademarks of their respective owners and are used here only to describe compatibility.
 
 ### 2. Provided "as is"
 These templates are provided **"as is", without warranty of any kind**, express or implied, including fitness for a particular purpose, accuracy or reliability. AI models can be wrong, misunderstand instructions, or behave differently as the underlying platform changes. See [LICENSE](LICENSE).
@@ -41,7 +41,7 @@ By using these templates you agree to this disclaimer.
 ## 中文
 
 ### 1. 与 xAI / X 无关
-本项目是赵梓杰（Tsz Kit Zhao）个人发布的社区项目，**并非** xAI、SpaceXAI、X Corp. 或其关联公司出品，也未经其认可、赞助或审核。"Grok"、"Grok Bot"、"X" 等名称和标志归各自所有者所有，此处仅用于说明兼容性。
+本项目是 Ni_ck 个人发布的社区项目，**并非** xAI、SpaceXAI、X Corp. 或其关联公司出品，也未经其认可、赞助或审核。"Grok"、"Grok Bot"、"X" 等名称和标志归各自所有者所有，此处仅用于说明兼容性。
 
 ### 2. 按"现状"提供
 这些模版**按"现状"提供，不附带任何明示或暗示的保证**，包括适用性、准确性和可靠性。AI 可能出错、误解指令，或因平台更新而表现不同。详见 [LICENSE](LICENSE)。
